@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine’s Invitation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: "Georgia", serif;
+      background: linear-gradient(to bottom, #fff0f5, #ffffff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      max-width: 420px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    h1 {
+      color: #b30059;
+    }
+    p {
+      font-size: 16px;
+      color: #333;
+      line-height: 1.6;
+    }
+    .details {
+      margin: 20px 0;
+      font-weight: bold;
+    }
+    footer {
+      margin-top: 25px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>You’re Invited</h1>
+    <p>
+      With great affection, I would like to formally invite you to spend
+      Valentine’s Day with me. This evening is prepared with care, meant to
+      celebrate us and create memories worth keeping.
+    </p>
+
+    <div class="details">
+      📅 February 14<br>
+      ⏰ [Add Time]<br>
+      📍 [Add Location]
+    </div>
+
+    <p>
+      Your presence would truly make the evening complete.
+    </p>
+
+    <footer>
+      With love,<br>
+      <strong>Francis Kenneth Martinez</strong> ❤️
+    </footer>
+  </div>
+
+</body>
+</html>  
